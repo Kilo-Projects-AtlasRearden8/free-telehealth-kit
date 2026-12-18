@@ -11,8 +11,9 @@ Files:
   3. Questions for My Provider
   4. Follow-Up Log
   5. Visit Summary
-- `kit.css` — screen styles and `@media print` styles so each section prints on its own page
-- `kit.js` — reserved for interactivity (print button hook, currently unused on screen)
+  Includes a "Print this kit" button wired to `window.print()` via `kit.js`, hidden when printing.
+- `kit.css` — screen styles and `@media print` styles so each section prints on its own page; print button hidden on paper
+- `kit.js` — wires the print button to `window.print()` and hides it on the printed page
 - `test/kit.test.js` — automated tests run offline with `node --test`
 - `package.json` — `"test": "node --test"`
 - `README.md` — usage instructions with copy-paste commands, credits Asdale Dynamics, LLC
@@ -23,7 +24,7 @@ Files:
 
 ## How to run it
 
-Open `index.html` in any browser (Chrome, Edge, Firefox, Safari) and print (Ctrl+P / Cmd+P). Fill out by hand before, during, and after the telehealth visit. No server, no install, no account.
+Open `index.html` in any browser (Chrome, Edge, Firefox, Safari) and print (Ctrl+P / Cmd+P), or click the "Print this kit" button. Fill it out by hand before, during, and after the telehealth visit. No server, no install, no account.
 
 To run the automated tests:
 
@@ -33,14 +34,14 @@ npm test
 
 ## Verification results
 
-- `npm test`: 7 tests, 7 pass, 0 fail (offline, Node.js built-in `node:test`)
-- Manual check: `index.html` contains all five section IDs, the "Not medical advice" disclaimer on every section, the "no account needed" statement, and the Asdale Dynamics, LLC credit
+- `npm test`: 9 tests, 9 pass, 0 fail (offline, Node.js built-in `node:test`)
+- `index.html` contains all five section IDs, the "Not medical advice" disclaimer on every section, the "no account needed" statement, and the Asdale Dynamics, LLC credit
 - `kit.css` contains `@media print` with page-break rules
+- `kit.js` wires `#print-kit` to `window.print()` and hides it when printing
 - No stubs, TODOs, or placeholder content in source files
-- Git initialized and committed as `d869826` on branch `main` (root commit). Not pushed, no remote created.
+- Git initialized and committed. Not pushed, no remote created.
 
 ## Known gaps
 
-- `kit.js` currently has no interactive behavior (print button element does not exist in `index.html`); script tag is present and harmless
 - No automated visual/print rendering test; print output verified by code review of `@media print` rules only
-- No branding assets (logo, colors beyond basic CSS)
+- No branding assets (logo, custom colors beyond the basic CSS palette)

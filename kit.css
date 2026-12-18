@@ -156,6 +156,33 @@ tbody td {
   padding-top: 8px;
 }
 
+.button-group {
+  margin: 22px 0;
+}
+
+button#print-kit {
+  background: #0f3d5c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button#print-kit:hover {
+  background: #0a2d45;
+}
+
+button#print-kit:focus-visible {
+  outline: 3px solid #0f3d5c;
+  outline-offset: 3px;
+}
+
 .credit {
   font-size: 14px;
   margin-top: 22px;

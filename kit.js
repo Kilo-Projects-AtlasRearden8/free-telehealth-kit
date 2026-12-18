@@ -11,5 +11,10 @@
       event.preventDefault();
       window.print();
     });
+
+    // Hide the print button on the printed page so it does not appear on paper.
+    var style = document.createElement("style");
+    style.textContent = "@media print { #print-kit { display: none; } }";
+    document.head.appendChild(style);
   }
 })();
