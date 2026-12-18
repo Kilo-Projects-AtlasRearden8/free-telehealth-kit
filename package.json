@@ -1,0 +1,16 @@
+{
+  "name": "@asdale-dynamics/telehealth-visit-kit",
+  "version": "1.0.0",
+  "description": "Free printable kit for telehealth visits: visit checklist, medication list, questions for the provider, follow-up log, visit summary. Education only, not medical advice.",
+  "license": "MIT",
+  "type": "module",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dylanasdale/free-telehealth-kit"
+  }
+}

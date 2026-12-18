@@ -1,0 +1,230 @@
+/* Telehealth Visit Kit — print styles by Asdale Dynamics, LLC */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #1a1a1a;
+  line-height: 1.5;
+  background: #f7f8fa;
+}
+
+.page {
+  background: white;
+  margin: 24px auto;
+  padding: 32px 40px;
+  max-width: 720px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+}
+
+.page h1 {
+  font-size: 34px;
+  margin: 0 0 8px 0;
+  color: #0f3d5c;
+}
+
+.page h2 {
+  font-size: 22px;
+  margin: 0 0 10px 0;
+  color: #0f3d5c;
+  border-bottom: 2px solid #0f3d5c;
+  padding-bottom: 6px;
+}
+
+.page h2 + .page-note {
+  margin-top: 0;
+}
+
+.subtitle {
+  font-size: 17px;
+  color: #444;
+  margin: 4px 0 22px 0;
+}
+
+.page-note {
+  font-size: 13px;
+  color: #555;
+  margin: 6px 0 14px 0;
+}
+
+.meta {
+  font-size: 14px;
+  color: #444;
+  background: #eef2f7;
+  padding: 14px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.meta p {
+  margin: 4px 0;
+}
+
+ul, ol {
+  margin: 8px 0 16px 0;
+  padding-left: 22px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+.checklist li {
+  margin: 9px 0;
+}
+
+.notes-box {
+  border: 1px solid #c9d4dd;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin: 14px 0;
+}
+
+.notes-box p {
+  margin: 8px 0;
+  color: #222;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 18px 0;
+  font-size: 13px;
+}
+
+th, td {
+  border: 1px solid #b9c6cf;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background: #eef2f7;
+  color: #0f3d5c;
+  font-weight: 600;
+}
+
+tbody tr {
+  min-height: 30px;
+}
+
+tbody td {
+  color: #333;
+}
+
+.two-col {
+  display: flex;
+  gap: 16px;
+  margin: 14px 0;
+}
+
+.two-col > div {
+  flex: 1;
+}
+
+.sample {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f3d5c;
+  margin: 14px 0 6px 0;
+}
+
+.sample-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sample-list li {
+  background: #f1f5f9;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #222;
+}
+
+.disclaimer {
+  font-size: 11px;
+  color: #777;
+  margin-top: 18px;
+  border-top: 1px solid #ddd;
+  padding-top: 8px;
+}
+
+.credit {
+  font-size: 14px;
+  margin-top: 22px;
+  color: #0f3d5c;
+  font-weight: 600;
+}
+
+.credit-footer {
+  text-align: center;
+  font-size: 11px;
+  color: #888;
+  margin-top: 26px;
+}
+
+/* Screen-only tweaks */
+@media screen {
+  body {
+    background: #f7f8fa;
+  }
+}
+
+/* Print */
+@media print {
+  * {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+  }
+  body {
+    background: white !important;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+  }
+  .page {
+    break-before: page;
+    margin: 0;
+    padding: 18px 22px;
+    max-width: none;
+    width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+    background: white !important;
+  }
+  .page:first-child {
+    break-before: auto;
+  }
+  h1, h2 {
+    color: #000 !important;
+  }
+  h2 {
+    border-bottom-color: #000 !important;
+  }
+  th {
+    background: #e8e8e8 !important;
+    color: #000 !important;
+  }
+  .meta, .notes-box, table {
+    background: white !important;
+  }
+  .disclaimer, .credit-footer, .credit {
+    color: #444 !important;
+  }
+  a {
+    text-decoration: none;
+  }
+  input[type="checkbox"] {
+    width: 12px;
+    height: 12px;
+  }
+}
